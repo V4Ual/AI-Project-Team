@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+.next-verify/
+out/
+
+# Local environment files
+.env
+.env.local
+.env.*.local
+
+# Runtime state, AI config, sessions & generated apps
+.data/
+
+# Downloaded offline neural voice models (large binaries)
+models/kokoro/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
